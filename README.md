@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="02_Social/banner-cover@1500x500.png" alt="GenDojo" width="640">
+<img src="02_Social/banner-cover-1500x500.png" alt="GenDojo" width="640">
 
 # GenDojo Brand Kit
 
